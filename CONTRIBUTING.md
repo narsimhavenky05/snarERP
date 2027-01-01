@@ -14,3 +14,5 @@ New to ERP terms such as SKU, UOM, PO or on-hand stock? See the [glossary](docs/
 - Advanced: architecture proposals, scalability, security and integration design.
 
 No credentials, copied proprietary code, spam PRs, or changes solely to inflate activity. You must understand and be able to explain contributed code, including AI-assisted code. Keep discussions professional and inclusive. Report vulnerabilities privately as described in SECURITY.md.
+
+For the detailed local test and review steps, see [the contributor regression checklist](docs/testing-checklist.md).
