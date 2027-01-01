@@ -6,6 +6,8 @@
 4. Run `npm test` again. Open a PR referencing the issue and describe changes, trade-offs, and test results.
 5. Respond to review feedback respectfully. Passing tests alone do not guarantee merging; maintainers review correctness, scope, safety and compatibility.
 
+New to ERP terms such as SKU, UOM, PO or on-hand stock? See the [glossary](docs/glossary.md).
+
 ## Contributor tracks
 - Beginner: documentation, examples and focused tests.
 - Intermediate: prototype modules, interface validation and developer tooling.
