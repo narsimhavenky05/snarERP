@@ -8,6 +8,8 @@
 
 New to ERP terms such as SKU, UOM, PO or on-hand stock? See the [glossary](docs/glossary.md).
 
+Adding or changing a form, table, dialog or navigation? Check the [accessibility checklist](docs/accessibility-checklist.md).
+
 ## Contributor tracks
 - Beginner: documentation, examples and focused tests.
 - Intermediate: prototype modules, interface validation and developer tooling.
