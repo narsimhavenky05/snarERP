@@ -25,7 +25,7 @@ npm test
 - [ ] Audit and reporting
 - [ ] Integration APIs
 
-See [ROADMAP.md](ROADMAP.md) for milestones, [CONTRIBUTING.md](CONTRIBUTING.md) for contribution steps and [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
+See [ROADMAP.md](ROADMAP.md) for milestones, [CONTRIBUTING.md](CONTRIBUTING.md) for contribution steps, [the pre-alpha release process](docs/release-process.md) for release verification, and [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
 
 ## Join development
 
