@@ -1,6 +1,6 @@
 # ERP glossary
 
-Shared terms for snarERP contributors. All examples are fictional. snarERP is pre-alpha: only the inventory movement ledger (`stockBalance` in `src/core.mjs`) exists in code, and the other terms describe the intended domain.
+Shared terms for snarERP contributors. All examples are fictional. snarERP is pre-alpha: only a stock balance calculation (`stockBalance` in `src/core.mjs`, which sums a caller-provided list of movements) exists in code; there is no persistence or ledger storage yet, and the other terms describe the intended domain.
 
 ## Items and units
 
@@ -42,6 +42,6 @@ A document records an intention or an event. A document changing status does not
 | Sales order for 20 | order `confirmed` | 80 | 20 | 60 |
 | Shipment of 20 | order `shipped` | 60 | 0 | 60 |
 
-Only the goods receipt and the shipment change on-hand stock. The PO and the sales order change status, and the sales order also changes reserved stock.
+In this example, only the goods receipt and the shipment change on-hand stock. Returns also change it (see Return above). The PO and the sales order change status, and the sales order also changes reserved stock.
 
 See also [CONTRIBUTING.md](../CONTRIBUTING.md) and [ROADMAP.md](../ROADMAP.md).
