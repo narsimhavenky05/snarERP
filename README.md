@@ -27,6 +27,9 @@ npm test
 
 See [ROADMAP.md](ROADMAP.md) for milestones, [CONTRIBUTING.md](CONTRIBUTING.md) for contribution steps and [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
 
+New contributors can follow the [contributor setup guide](CONTRIBUTOR_SETUP.md) for platform-specific
+commands and troubleshooting.
+
 ## Join development
 
 Browse [good first issues](https://github.com/narsimhavenky05/snarERP/labels/good%20first%20issue) or [help wanted](https://github.com/narsimhavenky05/snarERP/labels/help%20wanted). Documentation, tests, accessibility, design proposals and bounded implementations are welcome. Please discuss major architectural changes before coding.
